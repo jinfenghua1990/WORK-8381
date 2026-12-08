@@ -1,0 +1,1 @@
+"""ledger domain: implementation pending."""

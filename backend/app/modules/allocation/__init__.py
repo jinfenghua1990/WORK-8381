@@ -1,0 +1,1 @@
+"""Business allocation domain."""
